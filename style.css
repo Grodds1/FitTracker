@@ -305,15 +305,15 @@ button:hover {
 
 .schedule-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
 }
 
 .day-card {
     background: #ffffff;
     /* border: 1px solid #292929; */
-    border-radius: 16px;
-    padding: 20px;
+    border-radius: 12px;
+    padding: 14px 10px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
@@ -324,38 +324,39 @@ button:hover {
 }
 
 .workout-icon {
-    font-size: 32px;
-    margin-bottom: 12px;
+    font-size: 25px;
+    margin-bottom: 8px;
 }
 
 .day-card h3 {
-    margin: 0 0 8px;
-    font-size: 20px;
+    margin-bottom: 6px;
+    font-size: 16px;
     color: #111827;
 }
 
 .workout-name {
-    margin: 0 0 16px;
-    font-size: 15px;
+    margin-bottom: 12px;
+    font-size: 13px;
     font-weight: 600;
+    line-height: 1.4;
     color: #374151;
 }
 
 .workout-details {
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    margin-bottom: 18px;
-    font-size: 14px;
+    gap: 5px;
+    margin-bottom: 12px;
+    font-size: 11px;
     color: #374151;
 }
 
 .difficulty {
     display: inline-block;
     width: fit-content;
-    padding: 5px 10px;
+    padding: 4px 6px;
     border-radius: 20px;
-    font-size: 12px;
+    font-size: 10px;
     font-weight: 600;
 }
 
@@ -376,12 +377,12 @@ button:hover {
 
 .complete-workout {
     width: 100%;
-    padding: 11px 14px;
+    padding: 9px 5px;
     border: none;
     border-radius: 10px;
     background: #111827;
     color: white;
-    font-size: 14px;
+    font-size: 11px;
     font-weight: 600;
     cursor: pointer;
     transition: 0.2s ease;
@@ -497,8 +498,110 @@ button:hover {
     font-size: 13px;
 }
 
+.contact {
+    padding: 80px 8%;
+    background: #151515;
+}
+
+.contact-form {
+    max-width: 700px;
+    margin: auto;
+}
+
+.contact-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.contact-form .input-group {
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #ddd;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #333;
+    border-radius: 10px;
+    background: #1f1f1f;
+    color: white;
+    outline: none;
+    font-family: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ff4d00;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    border: none;
+    cursor: pointer;
+    margin: 30px;
+    border-radius: 20px;
+}
+
+.footer {
+    padding: 50px 8% 20px;
+    background: #0a0a0a;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.footer h2 {
+    color: #ff4d00;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    color: #888;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-links a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #ff4d00;
+}
+
+.footer-bottom {
+    border-top: 1px solid #222;
+    margin-top: 35px;
+    padding-top: 20px;
+    text-align: center;
+}
+
 
 /* MR */
+
+@media (max-width: 1000px) {
+    .schedule-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
 
 @media (max-width:768px) {
     nav {
@@ -612,6 +715,25 @@ button:hover {
     .trainer-grid {
         grid-template-columns: 1fr;
         gap: 18px;
+    }
+    .contact {
+        padding: 60px 20px;
+    }
+    .contact-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    .footer {
+        padding: 40px 20px 20px;
+    }
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
     }
 }
 
