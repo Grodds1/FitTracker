@@ -20,22 +20,23 @@ fitnessForm.addEventListener("submit", function(e) {
         level: document.getElementById("level").value
     };
 
+
+
     // Save the profile
     localStorage.setItem("fitTrackUser", JSON.stringify(user));
+
+    localStorage.removeItem("completedWorkouts");
+
+    updateDashboard(user);
+
+    document.getElementById("dashboard").scrollIntoView({
+        behavior: "smooth"
+    });
 
     alert(`welcome ${user.name}! Your fitness profile has been created successfully.`);
 });
 
-// ============================================================
-// Load User Profile
-// ============================================================
-function loadUserProfile() {
-    const savedUser = localStorage.getItem("fitTrackUser");
-    if (!savedUser) {
-        return;
-    }
-
-    const user = JSON.parse(savedUser);
+function updateDashboard(user) {
 
     document.getElementById("userName").textContent = user.name;
     document.getElementById("userWeight").textContent = user.weight;
@@ -46,6 +47,19 @@ function loadUserProfile() {
     generateRecommendation(user.goal);
     generateWorkout(user.goal, user.level);
     generateWeeklySchedule(user.goal);
+}
+
+// ============================================================
+// Load User Profile
+// ============================================================
+function loadUserProfile() {
+    const savedUser = localStorage.getItem("fitTrackUser");
+    if (!savedUser)
+        return;
+
+    const user = JSON.parse(savedUser);
+
+    updateDashboard(user);
 }
 
 // =============================================================
@@ -93,7 +107,7 @@ function generateRecommendation(goal) {
         recommendationTitle.textContent = "Weight Loss Plan 🔥";
         recommendationText.textContent = "Combine strenght training with cardio while maintaining a calorie deficit for a steady fat loss.";
 
-    } else if (goal === "Increase Strenght") {
+    } else if (goal === "Increase Strength") {
         recommendationTitle.textContent = "Strenght Training Plan 🤸‍♀️";
         recommendationText.textContent = "Focus on heavy compound lifts, proper recovery, and gradually increasing the weight you lift.";
 
