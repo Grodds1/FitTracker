@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTrack | Your Personal Fitness Journey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <h1>FitTracker</h1>
+
+            <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#trainers">Trainers</a></li>
+                <li><a href="#contacts">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <span class="hero-tag">Personalized Fitness Platform</span>
+
+            <h2>Train Smarter. Achieve Your Dream Body</h2>
+
+            <p>
+                Get personalized workout plans, track your progress, calculate your BMI, and reach your fitness goals with FitTrack.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="primary-btn"><a href="#register">Get Started</a></button>
+                <button class="secondary-button"><a href="#weeklyPlans">Explore programs</a></button>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <h3>10k+</h3>
+                    <p>Active Members</p>
+                </div>
+
+                <div class="stat">
+                    <h3>500+</h3>
+                    <p>Workout Plans</p>
+                </div>
+
+                <div class="stat">
+                    <h3>98%</h3>
+                    <p>Success Rate</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Signup Section -->
+
+    <section class="registeration" id="register">
+
+        <h2>Create Your Fitness Profile</h2>
+        <p>Tell us about yourself so we can personalize your fitness juorney.</p>
+
+        <form id="fitnessForm">
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Age</label>
+                <input type="number" id="age" placeholder="Age" required>
+            </div>
+
+            <div class="input-group">
+                <label>Height (cm)</label>
+                <input type="number" id="height" placeholder="Height" required>
+            </div>
+
+            <div class="input-group">
+                <label>Weight (kg)</label>
+                <input type="number" id="weight" placeholder="Weight" required>
+            </div>
+
+            <div class="input-group">
+                <label>Body Type</label>
+                <select name="Body-Type" id="bodyType">
+                    <option value="">Select Body Type</option>
+                    <option>Ectomorph (Slim)</option>
+                    <option>Mesomorph (Athletic)</option>
+                    <option>Endomorph (Broad)</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Fitness Goal</label>
+                <select name="Fitness-Goal" id="goal">
+                    <option value="">Select Goal</option>
+                    <option>Build Muscle</option>
+                    <option>Lose Weight</option>
+                    <option>Stay Fit</option>
+                    <option>Increase Strength</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Experience Level</label>
+                <select name="Experience" id="level">
+                    <option value="">Select Level</option>
+                    <option>Beginner</option>
+                    <option>Intermediate</option>
+                    <option>Advanced</option>
+                    
+                </select>
+            </div>
+
+            <button type="submit">
+                Create My Plan
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Dashboard Section -->
+    <section class="dashboard" id="dashboard">
+
+        <div class="dashboard-header">
+            <p class="dashboard-label">YOUR PERSONAL FITNESS DASHBOARD</p>
+            <h2>Welcome, <span id="userName">User</span>👋</h2>
+            <p>Your fitness journey, personalized for you.</p>
+        </div>
+
+        <div class="profie-summary">
+
+            <div class="summary-card">
+                <span>Weight</span>
+                <h3><span id="userWeight">0</span> kg</h3>
+            </div>
+
+            <div class="summary-card">
+                <span>Height</span>
+                <h3><span id="userHeight">0</span> cm</h3>
+            </div>
+
+            <div class="summary-card">
+                <span>BMI</span>
+                <h3 id="userBMI">0</h3>
+            </div>
+
+            <div class="summary-card">
+                <span>Goal</span>
+                <h3 id="userGoal">Not set</h3>
+            </div>
+        </div>
+
+        <div class="recommendation">
+
+            <div>
+                <span class="dashboard-label">YOUR RECOMMENDATION</span>
+                <h2 id="recommendationTitle">Your Personalized Plan</h2>
+
+                <p id="recommendationText">Your personalized fitness recommendations will appear here.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workout Plan -->
+    <section class="plan" id="programs">
+        <div class="workout-plan">
+
+            <h2>Today's Workout</h2>
+
+            <ul id="workoutList">
+                <li>Your workout will appear here.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Weekly Plan -->
+    <section class="weekly-plan" id="weeklyPlans">
+
+        <h2>Weekly Workout Schedule</h2>
+
+        <div id="weeklySchedule" class="schedule-grid">
+
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section class="trainers" id="trainers">
+
+        <div class="section-header">
+            <span class="section-tag">MEET THE EXPERTS</span>
+            <h2>Train With The Best</h2>
+            <p>Get guidance from experienced fitness professionals who are committed to helping you reach your goals.</p>
+        </div>
+
+        <div class="trainer-grid">
+
+            <div class="trainer-card">
+                <div class="trainer-icon">💪</div>
+
+                <h3>Alex Ademola</h3>
+                <p class="trainer-specialty">Strength & Muscle Coach</p>
+
+                <p>Specializes in strength training, muscle building, and progressive workout programs.</p>
+
+                <div class="trainer-rating">
+                    ⭐ 4.9. 8 Years Experience
+                </div>
+            </div>
+
+            <div class="trainer-card">
+                <div class="trainer-icon">🏃‍♂️</div>
+
+                <h3>Eunice Igwe</h3>
+                <p class="trainer-specialty">Weight Loss Specialist</p>
+
+                <p>Helps members build sustainable workout routines focused on fat loss, cardio, and healthy habits.</p>
+
+                <div class="trainer-rating">
+                    ⭐ 4.8. 6 Years Experience
+                </div>
+            </div>
+
+            <div class="trainer-card">
+                <div class="trainer-icon">🧘‍♂️</div>
+
+                <h3>David Segun</h3>
+                <p class="trainer-specialty">Mobility & Wellness Coach</p>
+
+                <p>Focuses on mobility, flexibility, recovery, and improve overall movement quality.</p>
+
+                <div class="trainer-rating">
+                    ⭐ 5.0. 10 Years Experience
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+
+        <div class="section-header">
+            <span section-tag>GET IN TOUCH</span>
+            <h2>Let's talk fitness</h2>
+
+            <p>
+                Have a question or need help with your fitness journey? We'd love to hear from you.
+            </p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+            <div class="contact-row">
+                <div class="input-group">
+                    <label for="contactName">Name</label>
+                    <input type="text" id="contactName" placeholder="Your Name" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="contactEmail">Email</label>
+                    <input type="email" id="contactEmail" placeholder="Your Email" required>
+                </div>
+            </div>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
